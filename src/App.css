@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  /* color kustomasi*/
+  --color-brand-orange: #E65C26;
+  --color-brand-charcoal: #2d2d2d;
+  --color-brand-primary: #F8F6F2;
+
+  /* font kustomasi*/
+  --font-display: "Passion One", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}

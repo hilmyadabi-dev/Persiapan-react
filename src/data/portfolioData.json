@@ -1,0 +1,69 @@
+{
+  "projects": [
+    {
+      "id": "01",
+      "shortLabel": "01 / FINTECH APP • DIGITAL PLATFORM",
+      "title": "FINTECH PLATFORM",
+      "subtitle": "01 / MOBILE BANKING & ASSET MANAGEMENT",
+      "meta": "PRODUCT DESIGN • UX/UI • 2024",
+      "image": "https://placehold.co/600x400/F8F6F2/2D2D2D?text=Fintech+Platform",
+      "description": "An intuitive mobile financial ecosystem empowering seamless global assets, trading, and cross-border transactions."
+    },
+    {
+      "id": "02",
+      "shortLabel": "02 / BRAND IDENTITY • MONO STUDIO",
+      "title": "MONO STUDIO IDENTITY",
+      "subtitle": "02 / VISUAL SYSTEM & BRAND GUIDELINES",
+      "meta": "BRANDING • ART DIRECTION • 2024",
+      "image": "https://placehold.co/600x400/2D2D2D/F8F6F2?text=Mono+Studio",
+      "description": "Minimalist modular identity and typography system crafted for a contemporary multidisciplinary design studio."
+    },
+    {
+      "id": "03",
+      "shortLabel": "03 / INDUSTRIAL DESIGN • CHAIR",
+      "title": "ERGONOMIC LOUNGE CHAIR",
+      "subtitle": "03 / 3D MODELING & FURNITURE PROTOTYPE",
+      "meta": "INDUSTRIAL DESIGN • CAD • 2023",
+      "image": "https://placehold.co/600x400/E65C26/F8F6F2?text=Lounge+Chair",
+      "description": "Sustainable bent-wood and tubular steel seating engineered for modern creative workspaces."
+    },
+    {
+      "id": "04",
+      "shortLabel": "04 / WEB PLATFORM • E-COMMERCE",
+      "title": "ATELIER STOREFRONT",
+      "subtitle": "04 / HEADLESS COMMERCE & EDITORIAL SHOP",
+      "meta": "FULLSTACK • NEXT.JS • 2024",
+      "image": "https://placehold.co/600x400/F8F6F2/2D2D2D?text=Atelier+Storefront",
+      "description": "High-speed editorial shopping experience blending interactive lookbooks with seamless checkout flows."
+    },
+    {
+      "id": "05",
+      "shortLabel": "04 / WEB PLATFORM • E-COMMERCE",
+      "title": "ATELIER STOREFRONT",
+      "subtitle": "04 / HEADLESS COMMERCE & EDITORIAL SHOP",
+      "meta": "FULLSTACK • NEXT.JS • 2024",
+      "image": "https://placehold.co/600x400/F8F6F2/2D2D2D?text=Atelier+Storefront",
+      "description": "High-speed editorial shopping experience blending interactive lookbooks with seamless checkout flows."
+    }
+  ],
+  "experiences": [
+    {
+      "id": "01",
+      "shortLabel": "01 / FULLSTACK ENGINEER • TECH CORP",
+      "title": "SENIOR FULLSTACK DEV",
+      "subtitle": "01 / PT TEKNOLOGI DIGITAL INDONESIA",
+      "meta": "FULL-TIME • 2023 - PRESENT",
+      "image": "https://placehold.co/600x400/2D2D2D/F8F6F2?text=Senior+Fullstack+Dev",
+      "description": "Led frontend architecture and API microservices development serving over 200k monthly active users."
+    },
+    {
+      "id": "02",
+      "shortLabel": "02 / AI ENGINEER • STARTUP LAB",
+      "title": "AI & LLM ENGINEER",
+      "subtitle": "02 / CREATIVE AI STUDIO",
+      "meta": "CONTRACT • 2022 - 2023",
+      "image": "https://placehold.co/600x400/E65C26/F8F6F2?text=AI+%26+LLM+Engineer",
+      "description": "Built custom RAG pipelines, document automation agents, and interactive AI web interfaces."
+    }
+  ]
+}

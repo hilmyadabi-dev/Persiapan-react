@@ -1,0 +1,50 @@
+[
+  {
+    "id": "01",
+    "category": "Frontend & UI",
+    "skills": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Figma",
+      "Framer Motion"
+    ]
+  },
+  {
+    "id": "02",
+    "category": "Backend & Systems",
+    "skills": [
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "REST & GraphQL",
+      "Redis"
+    ]
+  },
+  {
+    "id": "03",
+    "category": "AI & LLM Engineering",
+    "skills": [
+      "PyTorch",
+      "LangChain",
+      "OpenAI API",
+      "RAG Pipelines",
+      "Vector DB",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "04",
+    "category": "Cloud & DevOps",
+    "skills": [
+      "Docker",
+      "Git & GitHub",
+      "AWS",
+      "Linux",
+      "CI/CD Actions",
+      "Vercel"
+    ]
+  }
+]
